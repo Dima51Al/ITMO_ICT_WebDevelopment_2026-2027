@@ -13,6 +13,10 @@ nav:
       - Модель и архитектура: lr2/architecture.md
       - Практики: lr2/practices.md
       - Проверка и защита: lr2/verification.md
+  - ЛР3. Завуч школы:
+      - Запуск и модель: lr3/index.md
+      - API завуча: lr3/api.md
+      - Практики: lr3/practices.md
 markdown_extensions:
   - admonition
   - tables

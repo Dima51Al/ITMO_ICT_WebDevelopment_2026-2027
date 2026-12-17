@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - mkdocs.yml
-      - docs/index.md
+      - docs/**
       - .github/workflows/docs.yml
   workflow_dispatch:
 permissions:
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Build both lab reports
+      - name: Build lab reports
         run: |
           lab1=sources/lab1/students/к3340/Afanasyev_Dmitry/laboratory_work_1
           lab2=sources/lab2/students/к3340/Afanasyev_Dmitry/laboratory_work_2
