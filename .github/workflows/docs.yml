@@ -27,6 +27,10 @@ jobs:
         with:
           ref: lab2
           path: sources/lab2
+      - uses: actions/checkout@v4
+        with:
+          ref: lab4
+          path: sources/lab4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -37,6 +41,7 @@ jobs:
           pip install -r "$lab1/requirements-docs.txt"
           cp -R "$lab1/docs/lr1" docs/lr1
           cp -R "$lab2/docs" docs/lr2
+          cp -R sources/lab4/students/к3340/Afanasyev_Dmitry/laboratory_work_4/docs docs/lr4
           mkdocs build --strict
       - uses: actions/upload-pages-artifact@v3
         with:

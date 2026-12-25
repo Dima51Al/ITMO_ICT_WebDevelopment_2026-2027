@@ -17,6 +17,9 @@ nav:
       - Запуск и модель: lr3/index.md
       - API завуча: lr3/api.md
       - Практики: lr3/practices.md
+  - ЛР4. Завуч школы:
+      - Интерфейсы: lr4/index.md
+      - Практики: lr4/practices.md
 markdown_extensions:
   - admonition
   - tables
